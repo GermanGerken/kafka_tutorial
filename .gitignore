@@ -1,0 +1,13 @@
+.DS_Store
+.idea/
+venv/
+__pycache__/
+*.pyc
+
+method_2/kafka_2.13-*.tgz
+method_2/kafka_2.13-*/
+!method_2/producer.py
+!method_2/consumer.py
+
+logs/
+*.log
